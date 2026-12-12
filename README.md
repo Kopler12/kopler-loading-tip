@@ -9,6 +9,8 @@ One loading screen tip for surviving everyday adult life, written by
 
 > Tip: The laundry chair isn't furniture; it's a save point for clothes too clean to wash and too dirty to wear.
 
+Reviser note: I picked this tip because that chair pile quietly levels up every week until somebody finally respawns it into the wardrobe.
+
 ## License
 
 SPDX-License-Identifier: MIT
